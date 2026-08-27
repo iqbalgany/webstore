@@ -19,5 +19,8 @@
         "alpinejs": "^3.14.9",
         "preline": "^3.0.1",
         "vanilla-calendar-pro": "^3.0.3"
+    },
+    "allowScripts": {
+        "esbuild@0.25.1": true
     }
 }
